@@ -15,7 +15,7 @@
 - 🌏 **所在地**：China · Guangzhou
 - 🔗 **个人网站**：https://hwy.ac.cn
 - 📅 **GitHub 成员**：2016 年至今
-- 🛠️ **技术方向**：Java / Spring Boot、Go、Python、C/C++、大数据、ArkTS（鸿蒙）
+- 🛠️ **技术方向**：Java、Go、Rust、Python、C/C++、大数据、ArkTS（鸿蒙）
 - 🔥 **近期折腾**：鸿蒙版 OpenWrt 管理 App（iStore）、飞牛 NAS 工具链、51 单片机微内核（YI51-OS）
 - 🏗️ **贡献风格**：以独立构建为主，偏好交付「能跑起来」的完整实现
 
